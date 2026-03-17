@@ -9,7 +9,7 @@ public class Projectocontroller {
 
     @GetMapping("/mw")
     public String Alo() {
-        return "alo";
+        return "alo????";
     }
     
 }
